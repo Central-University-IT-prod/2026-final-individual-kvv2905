@@ -1,0 +1,92 @@
+.preferences-panel__toggle {
+  position: fixed;
+  left: var(--size-16);
+  bottom: var(--size-16);
+  z-index: var(--z-index-dev-tools);
+  padding: var(--size-8) var(--size-12);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  box-shadow: 0 var(--size-8) var(--size-24) var(--color-shadow-soft);
+  cursor: pointer;
+}
+
+.preferences-panel {
+  position: fixed;
+  left: var(--size-16);
+  bottom: var(--size-64);
+  z-index: var(--z-index-dev-tools);
+  width: min(380px, calc(100vw - var(--size-32)));
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-8);
+  padding: var(--size-12) var(--size-14);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  box-shadow: 0 var(--size-8) var(--size-24) var(--color-shadow-soft);
+}
+
+.preferences-panel__links {
+  display: flex;
+  gap: var(--size-10);
+}
+
+.preferences-panel__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--size-96);
+  padding: var(--size-8) var(--size-12);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  color: var(--color-primary);
+  font-weight: var(--weight-700);
+  text-decoration: none;
+}
+
+.preferences-panel__link:hover {
+  background: var(--color-ready-bg);
+}
+
+.preferences-panel__control {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--size-10);
+  font-size: var(--size-14);
+}
+
+.preferences-panel__control--checkbox {
+  grid-template-columns: auto minmax(0, 1fr);
+  justify-content: start;
+  gap: var(--size-10);
+}
+
+.preferences-panel__control input[type="checkbox"],
+.preferences-panel__control input[type="range"] {
+  accent-color: var(--color-primary);
+}
+
+.preferences-panel__control input[type="checkbox"] {
+  margin: var(--size-0);
+  cursor: pointer;
+}
+
+.preferences-panel__control select,
+.preferences-panel__control input[type="range"] {
+  width: min(180px, 100%);
+}
+
+.preferences-panel__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--size-8) var(--size-10);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  font-weight: var(--weight-600);
+  cursor: pointer;
+}

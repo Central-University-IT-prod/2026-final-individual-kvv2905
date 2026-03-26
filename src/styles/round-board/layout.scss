@@ -1,0 +1,111 @@
+.round-board {
+  max-width: var(--size-960);
+  margin: var(--size-0) auto;
+  padding: var(--size-24) var(--size-16);
+  display: grid;
+  gap: var(--size-18);
+}
+
+.round-board__header h1,
+.round-board__header p {
+  margin: var(--size-0);
+}
+
+.round-board__header h1 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.round-board__header p {
+  margin-top: var(--size-8);
+  color: var(--color-muted);
+}
+
+.round-board__finished-badge {
+  color: var(--color-primary);
+  font-weight: var(--weight-600);
+}
+
+.round-board__players {
+  padding: var(--size-12);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow: 0 6px 20px rgb(12 20 35 / 6%);
+}
+
+.round-board__players h2,
+.round-board__chooser {
+  margin-top: var(--size-0);
+}
+
+.round-board__players-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--size-10);
+  list-style: none;
+  margin: var(--size-0);
+  padding: var(--size-0);
+}
+
+.round-board__player-card {
+  display: grid;
+  justify-items: center;
+  gap: var(--size-6);
+  padding: var(--size-12);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: var(--color-surface);
+}
+
+.round-board__player-card--active {
+  border-color: var(--color-primary);
+  background: var(--color-ready-bg);
+}
+
+.round-board__player-main,
+.round-board__player-meta {
+  margin: var(--size-0);
+  text-align: center;
+}
+
+.round-board__player-main {
+  font-weight: var(--weight-700);
+}
+
+.round-board__player-meta {
+  color: var(--color-muted);
+}
+
+.round-board__summary-link {
+  padding: var(--size-12);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow: 0 6px 20px rgb(12 20 35 / 6%);
+}
+
+.round-board__summary-link h2,
+.round-board__summary-link p {
+  margin-top: var(--size-0);
+}
+
+.round-board__summary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: var(--size-0) var(--size-16);
+  border-radius: var(--size-8);
+  background: var(--color-primary);
+  color: var(--color-surface);
+  font-weight: var(--weight-700);
+  text-decoration: none;
+  box-shadow: 0 8px 16px rgb(13 78 166 / 20%);
+  transition: transform 0.15s ease;
+}
+
+.round-board__summary-button:hover {
+  transform: translateY(-1px);
+}

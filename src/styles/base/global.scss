@@ -1,0 +1,107 @@
+:root {
+  --font-family-base: "Segoe UI", "Helvetica Neue", arial, sans-serif;
+  --size-0: 0;
+  --size-1: 1px;
+  --size-6: 6px;
+  --size-8: 8px;
+  --size-10: 10px;
+  --size-12: 12px;
+  --size-14: 14px;
+  --size-16: 16px;
+  --size-18: 18px;
+  --size-20: 20px;
+  --size-28: 28px;
+  --size-24: 24px;
+  --size-32: 32px;
+  --size-40: 40px;
+  --size-56: 56px;
+  --size-64: 64px;
+  --size-96: 96px;
+  --size-120: 120px;
+  --size-220: 220px;
+  --size-300: 300px;
+  --size-420: 420px;
+  --size-720: 720px;
+  --size-840: 840px;
+  --size-960: 960px;
+  --z-index-dev-tools: 20;
+  --weight-600: 600;
+  --weight-700: 700;
+  --color-text: #14171f;
+  --color-surface: #fff;
+  --color-muted: #4a5468;
+  --color-border-soft: #d2d7e1;
+  --color-border-input: #b8c0d1;
+  --color-error: #b40024;
+  --color-primary: #0d4ea6;
+  --color-ready-border: #b9d2ff;
+  --color-ready-bg: #edf4ff;
+  --color-board-bg: #062c62;
+  --color-board-cell: #0b4fa5;
+  --color-board-cell-hover: #1364cc;
+  --color-board-cell-disabled: #5a6984;
+  --color-board-text: #f5f8ff;
+  --color-shadow-soft: rgb(12 20 35 / 18%);
+  --color-dev-cat-bg: #fef3cd;
+  --color-dev-cat-text: #5d4200;
+  --color-dev-auction-bg: #fddde6;
+  --color-dev-auction-text: #6f0f2a;
+  --color-page-bg: #f4f7fc;
+}
+
+html,
+body,
+#root {
+  margin: var(--size-0);
+  font-family: var(--font-family-base);
+  color: var(--color-text);
+  background: var(--color-page-bg);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html[data-animations="enabled"] .round-board__cell,
+html[data-animations="enabled"] .round-two-board__cell,
+html[data-animations="enabled"] .round-question__button,
+html[data-animations="enabled"] .final-round__button {
+  transition:
+    transform 0.15s ease,
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+html[data-animations="enabled"] .round-board__cell:hover,
+html[data-animations="enabled"] .round-two-board__cell:hover,
+html[data-animations="enabled"] .round-question__button:hover,
+html[data-animations="enabled"] .final-round__button:hover {
+  transform: translateY(-1px);
+}
+
+html[data-animations="enabled"] .round-question__card,
+html[data-animations="enabled"] .round-question__special,
+html[data-animations="enabled"] .final-round__card {
+  animation: fade-slide-in 0.22s ease;
+}
+
+html[data-animations="disabled"] *,
+html[data-animations="disabled"] *::before,
+html[data-animations="disabled"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@keyframes fade-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,33 @@
+.round-question__card {
+  padding: var(--size-16);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow: 0 6px 20px rgb(12 20 35 / 6%);
+}
+
+.round-question__card h2 {
+  margin-top: var(--size-0);
+}
+
+.round-question__special {
+  padding: var(--size-16);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow: 0 6px 20px rgb(12 20 35 / 6%);
+}
+
+.round-question__special h2,
+.round-question__special p {
+  margin-top: var(--size-0);
+}
+
+.round-question__special-hint {
+  color: var(--color-muted);
+}
+
+.round-question__timeout {
+  color: var(--color-error);
+  font-weight: var(--weight-600);
+}

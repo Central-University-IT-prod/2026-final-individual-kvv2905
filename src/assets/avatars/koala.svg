@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Koala avatar">
+  <rect width="120" height="120" rx="20" fill="#eef3fb" />
+  <circle cx="60" cy="64" r="30" fill="#9ca9bf" />
+  <circle cx="34" cy="52" r="14" fill="#9ca9bf" />
+  <circle cx="86" cy="52" r="14" fill="#9ca9bf" />
+  <circle cx="34" cy="52" r="7" fill="#dce3f1" />
+  <circle cx="86" cy="52" r="7" fill="#dce3f1" />
+  <circle cx="49" cy="61" r="4" fill="#1f1f1f" />
+  <circle cx="71" cy="61" r="4" fill="#1f1f1f" />
+  <ellipse cx="60" cy="72" rx="10" ry="8" fill="#2f3a4f" />
+  <path d="M54 80c2 4 10 4 12 0" stroke="#2f3a4f" stroke-linecap="round" stroke-width="2.5" />
+</svg>

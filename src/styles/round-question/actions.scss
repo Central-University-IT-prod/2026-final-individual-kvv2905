@@ -1,0 +1,42 @@
+.round-question__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-12);
+}
+
+.round-question__choice-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-10);
+}
+
+.round-question__button {
+  min-height: 42px;
+  padding: var(--size-0) var(--size-14);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  font: inherit;
+  font-weight: var(--weight-600);
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.round-question__button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.round-question__button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgb(12 20 35 / 12%);
+}
+
+.round-question__button--primary {
+  border: var(--size-0);
+  background: var(--color-primary);
+  color: var(--color-surface);
+}

@@ -1,0 +1,98 @@
+.dev-dock-toggle {
+  position: fixed;
+  top: var(--size-16);
+  right: var(--size-16);
+  z-index: var(--z-index-dev-tools);
+  padding: var(--size-8) var(--size-10);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  font-weight: var(--weight-700);
+  cursor: pointer;
+}
+
+.dev-dock {
+  position: fixed;
+  right: var(--size-16);
+  top: calc(var(--size-16) + var(--size-32));
+  z-index: var(--z-index-dev-tools);
+  width: min(var(--size-300), calc(100vw - var(--size-32)));
+  display: grid;
+  gap: var(--size-10);
+  padding: var(--size-12);
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  box-shadow: 0 var(--size-8) var(--size-24) var(--color-shadow-soft);
+}
+
+.dev-dock__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--size-10);
+}
+
+.dev-dock__header-actions {
+  display: flex;
+  gap: var(--size-8);
+}
+
+.dev-dock__header p {
+  margin: var(--size-0);
+  font-weight: var(--weight-700);
+}
+
+.dev-dock__link {
+  color: var(--color-primary);
+  font-size: var(--size-14);
+}
+
+.dev-dock__hint {
+  margin: var(--size-0);
+  color: var(--color-muted);
+  font-size: var(--size-14);
+}
+
+.dev-dock__player {
+  display: grid;
+  gap: var(--size-8);
+  padding-top: var(--size-8);
+  border-top: var(--size-1) solid var(--color-border-soft);
+}
+
+.dev-dock__player p {
+  margin: var(--size-0);
+}
+
+.dev-dock__form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--size-8);
+}
+
+.dev-dock__input {
+  width: 100%;
+  padding: var(--size-8) var(--size-10);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+}
+
+.dev-dock__actions {
+  display: flex;
+  gap: var(--size-8);
+}
+
+.dev-dock__button {
+  padding: var(--size-8) var(--size-10);
+  border: var(--size-1) solid var(--color-border-input);
+  border-radius: var(--size-8);
+  background: var(--color-surface);
+  cursor: pointer;
+}
+
+.dev-dock__button--primary {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-surface);
+}

@@ -1,0 +1,51 @@
+.setup {
+  max-width: var(--size-960);
+  margin: var(--size-0) auto;
+  padding: var(--size-24) var(--size-16);
+  display: grid;
+  gap: var(--size-16);
+}
+
+.setup__heading {
+  margin: var(--size-0);
+  font-size: clamp(1.95rem, 4.2vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+
+.setup__title {
+  margin: var(--size-0);
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.setup__hint {
+  margin: var(--size-8) var(--size-0) var(--size-0);
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  color: var(--color-muted);
+}
+
+.setup__next-link {
+  color: var(--color-primary);
+  font-weight: var(--weight-600);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.setup__dev-toggle,
+.setup__pack-manager,
+.setup__keys-panel,
+.setup__player,
+.setup__ready {
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: linear-gradient(180deg, #fff, #fbfdff);
+  box-shadow: 0 6px 20px rgb(12 20 35 / 6%);
+}
+
+@media (width >= 900px) {
+  .setup {
+    padding-inline: var(--size-24);
+  }
+}

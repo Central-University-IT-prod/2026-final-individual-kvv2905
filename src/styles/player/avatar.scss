@@ -1,0 +1,23 @@
+.player-avatar {
+  display: inline-block;
+  border: var(--size-1) solid var(--color-border-soft);
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--color-surface);
+  vertical-align: middle;
+}
+
+.player-avatar--sm {
+  width: var(--size-28);
+  height: var(--size-28);
+}
+
+.player-avatar--md {
+  width: var(--size-40);
+  height: var(--size-40);
+}
+
+.player-avatar--lg {
+  width: var(--size-56);
+  height: var(--size-56);
+}

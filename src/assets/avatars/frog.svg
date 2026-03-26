@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Frog avatar">
+  <rect width="120" height="120" rx="20" fill="#e0ffe6" />
+  <circle cx="60" cy="66" r="30" fill="#46b56a" />
+  <circle cx="46" cy="44" r="10" fill="#46b56a" />
+  <circle cx="74" cy="44" r="10" fill="#46b56a" />
+  <circle cx="46" cy="44" r="5.5" fill="#fff" />
+  <circle cx="74" cy="44" r="5.5" fill="#fff" />
+  <circle cx="46" cy="44" r="2.6" fill="#1f1f1f" />
+  <circle cx="74" cy="44" r="2.6" fill="#1f1f1f" />
+  <ellipse cx="60" cy="70" rx="16" ry="10" fill="#7ddf95" />
+  <path d="M47 80c6 8 20 8 26 0" stroke="#1f7d40" stroke-linecap="round" stroke-width="3" />
+</svg>

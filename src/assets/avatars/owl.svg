@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Owl avatar">
+  <rect width="120" height="120" rx="20" fill="#dde6ff" />
+  <ellipse cx="60" cy="66" rx="34" ry="34" fill="#7f6ca5" />
+  <circle cx="46" cy="58" r="14" fill="#fff" />
+  <circle cx="74" cy="58" r="14" fill="#fff" />
+  <circle cx="46" cy="58" r="7" fill="#1f1f1f" />
+  <circle cx="74" cy="58" r="7" fill="#1f1f1f" />
+  <path d="m60 64 10 12H50Z" fill="#f6b254" />
+  <path d="M39 38 27 20l20 10Zm42 0 12-18-20 10Z" fill="#7f6ca5" />
+  <path d="m35 89 10 13h-9Zm50 0-10 13h9Z" fill="#5b487f" />
+</svg>

@@ -1,0 +1,57 @@
+.round-question {
+  max-width: var(--size-840);
+  margin: var(--size-0) auto;
+  padding: var(--size-24) var(--size-16);
+  display: grid;
+  gap: var(--size-16);
+}
+
+.round-question__header h1,
+.round-question__header p {
+  margin: var(--size-0);
+}
+
+.round-question__header h1 {
+  font-size: clamp(1.7rem, 2.8vw, 2.35rem);
+  line-height: 1.1;
+}
+
+.round-question__header p {
+  margin-top: var(--size-8);
+  color: var(--color-muted);
+}
+
+.round-question__special-badge {
+  margin-top: var(--size-10);
+  color: var(--color-primary);
+  font-weight: var(--weight-700);
+}
+
+.round-question__timer {
+  --timer-progress: 1;
+
+  width: fit-content;
+  padding: var(--size-8) var(--size-16);
+  border: 3px solid var(--color-border-soft);
+  border-radius: var(--size-10);
+  background: var(--color-surface);
+  font-size: clamp(1.8rem, 3vw, 2.1rem);
+  font-weight: var(--weight-700);
+}
+
+.round-question__timer--expired {
+  color: var(--color-error);
+}
+
+html[data-animations="enabled"] .round-question__timer {
+  border: 3px solid transparent;
+  background:
+    linear-gradient(var(--color-surface), var(--color-surface)) padding-box,
+    conic-gradient(
+        from -90deg,
+        var(--color-primary) 0turn calc(var(--timer-progress) * 1turn),
+        var(--color-border-soft) 0turn 1turn
+      )
+      border-box;
+  transition: background 1s linear;
+}

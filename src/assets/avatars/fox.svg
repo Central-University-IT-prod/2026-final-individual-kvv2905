@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Fox avatar">
+  <rect width="120" height="120" rx="20" fill="#ffe4cb" />
+  <path d="M60 22 24 56l16 40h40l16-40Z" fill="#f1812f" />
+  <path d="m60 40 20 20H40Z" fill="#fff7ec" />
+  <circle cx="48" cy="62" r="4" fill="#1f1f1f" />
+  <circle cx="72" cy="62" r="4" fill="#1f1f1f" />
+  <path d="M54 72h12l-6 8Z" fill="#1f1f1f" />
+  <path d="M36 38 22 18l26 12Z" fill="#f1812f" />
+  <path d="M84 38 98 18 72 12Z" fill="#f1812f" />
+  <path d="m39 33-8-10 14 6Zm42 0 8-10-14 6Z" fill="#fff7ec" />
+</svg>
